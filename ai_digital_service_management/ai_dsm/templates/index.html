@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block content %}
+<div class="card"><h2>Submit a Service Request</h2>
+<p>Describe your problem. Our AI will classify it, set the priority and route it to the right team.</p>
+<form method="post">
+<label>Name</label><input name="name" required>
+<label>Email</label><input type="email" name="email" required>
+<label>Title</label><input name="title" required placeholder="e.g. Wifi not working">
+<label>Description</label><textarea name="description" rows="5" required></textarea>
+<button>Submit Request</button></form></div>
+{% endblock %}

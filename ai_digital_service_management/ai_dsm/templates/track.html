@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% block content %}
+{% if new and ticket %}<div class="card" style="background:#ecfdf5">✅ Request submitted! Your ticket number is <b>#{{ ticket.id }}</b>. Save it to track progress.</div>{% endif %}
+<div class="card"><h2>Track Ticket</h2>
+<form method="post"><label>Ticket number</label><input type="number" name="ticket_id" required><button>Search</button></form></div>
+{% if ticket %}
+<div class="card"><h3>#{{ ticket.id }} – {{ ticket.title }}</h3>
+<p>{{ ticket.description }}</p>
+<p><b>Status:</b> {{ ticket.status }} &nbsp; <b>Priority:</b> <span class="badge {{ticket.priority}}">{{ ticket.priority }}</span>
+&nbsp; <b>Submitted:</b> {{ ticket.created_at }}</p>
+<div class="ai"><b>🤖 AI Analysis</b><br>
+Category: {{ ticket.category }} ({{ ticket.confidence }}% confidence)<br>
+Sentiment: {{ ticket.sentiment }}<br>Assigned team: {{ ticket.team }}<br>
+Suggested reply: {{ ticket.suggestion }}</div></div>
+{% endif %}{% endblock %}

@@ -1,0 +1,42 @@
+text,category
+My internet is not working and wifi keeps disconnecting,Network
+Router is down no connection to the office network,Network
+VPN cannot connect from home,Network
+Very slow internet speed and high latency,Network
+Cannot reach the server network timeout,Network
+Wifi signal is weak in the conference room,Network
+LAN cable port not giving internet,Network
+DNS error website not loading,Network
+My laptop screen is broken and flickering,Hardware
+Printer is not printing paper jam,Hardware
+Keyboard keys stopped working,Hardware
+Computer will not turn on no power,Hardware
+Laptop battery drains very fast and overheating,Hardware
+Mouse is not detected by the system,Hardware
+Monitor shows no display signal,Hardware
+Hard disk making clicking noise,Hardware
+Application crashes when I open it,Software
+Need to install Microsoft Office on my computer,Software
+Software update failed with error message,Software
+Excel keeps freezing and closing,Software
+Cannot install antivirus program,Software
+The mobile app shows a bug when saving data,Software
+Operating system is slow and shows blue screen error,Software
+Browser keeps crashing on opening the portal,Software
+I forgot my password and cannot login,Account
+Please reset my account password,Account
+My account is locked after too many attempts,Account
+Need access permission to the shared folder,Account
+Create a new user account for the new employee,Account
+Two factor authentication code not received,Account
+Email account hacked suspicious login,Account
+I was charged twice on my invoice,Billing
+Need a refund for the last payment,Billing
+Invoice amount is incorrect please correct the bill,Billing
+Payment failed but money was deducted,Billing
+Want to change my subscription plan and pricing,Billing
+Please send me a copy of the receipt,Billing
+Where can I find the office working hours,General
+I want to give feedback about your service,General
+How do I contact the manager,General
+Need information about available services,General

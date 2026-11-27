@@ -1,0 +1,16 @@
+{% extends "base.html" %}{% block content %}
+<div class="stats">
+<div class="stat"><b>{{ stats.total }}</b>Total</div><div class="stat"><b>{{ stats.open }}</b>Open</div>
+<div class="stat"><b>{{ stats.high }}</b>High priority active</div><div class="stat"><b>{{ stats.resolved }}</b>Resolved</div></div>
+<div class="card"><h3>Requests by AI category</h3>
+{% for c in by_cat %}<div style="display:flex;gap:10px;align-items:center;margin:4px 0"><span style="width:90px">{{c.category}}</span>
+<div class="bar" style="width:{{ (c.c / stats.total * 100)|round }}%"></div><span>{{c.c}}</span></div>{% else %}<p>No data yet.</p>{% endfor %}</div>
+<div class="card"><h3>All Tickets</h3>
+<p>Filter: <a href="{{ url_for('dashboard') }}">All</a>{% for s in statuses %} | <a href="{{ url_for('dashboard', status=s) }}">{{s}}</a>{% endfor %}</p>
+<div style="overflow-x:auto"><table><tr><th>#</th><th>Title</th><th>User</th><th>Category</th><th>Priority</th><th>Sentiment</th><th>Team</th><th>Status</th></tr>
+{% for t in tickets %}<tr><td>{{t.id}}</td><td title="{{t.description}}">{{t.title}}</td><td>{{t.name}}</td><td>{{t.category}}</td>
+<td><span class="badge {{t.priority}}">{{t.priority}}</span></td><td>{{t.sentiment}}</td><td>{{t.team}}</td>
+<td><form class="inline" method="post" action="{{ url_for('update', ticket_id=t.id) }}"><select name="status">
+{% for s in statuses %}<option {{'selected' if s==t.status}}>{{s}}</option>{% endfor %}</select><button>Save</button></form></td></tr>
+{% else %}<tr><td colspan="8">No tickets.</td></tr>{% endfor %}</table></div></div>
+{% endblock %}
